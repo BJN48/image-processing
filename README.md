@@ -43,7 +43,7 @@ The system automatically processes and optimizes images using AWS Lambda and S3,
 - **Storage:** Amazon S3
 - **Deployment:** AWS EC2
 - **Language:** TypeScript & Python
-- **Infrastructure:** Serverless (S3 + Lambda)
+- **Infrastructure:** Hybrid (EC2 + Lambda)
 
 ---
 ## Demo Video
