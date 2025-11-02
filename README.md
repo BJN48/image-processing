@@ -56,8 +56,8 @@ The system automatically processes and optimizes images using AWS Lambda and S3,
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/Sadiya-27/image-optimization-pipline-on-aws.git
-cd image-optimization-pipline-on-aws
+git clone https://github.com/BJN48/image-processing.git
+cd image-processing
 ```
 
 ### 2️⃣ Install Dependencies
